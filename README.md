@@ -114,49 +114,7 @@ Buka tab **Profil**:
 - **State Management & Routing**: Riverpod (`flutter_riverpod`) & GoRouter (`go_router`)
 - **Paket Pendukung**: `intl`, `uuid`, `crypto`, `flutter_secure_storage`, `qr_flutter`, `fl_chart`, `pdf`, `printing`, `excel`, `file_picker`, `archive`, `image_picker`, `path_provider`, `share_plus`
 
----
 
-## Struktur Project
-
-```text
-usahaflow/
-├── android/
-├── assets/
-│   ├── images/
-│   └── icons/
-├── lib/
-│   ├── main.dart
-│   ├── app.dart
-│   ├── core/
-│   │   ├── constants/
-│   │   ├── database/
-│   │   ├── exceptions/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   ├── theme/
-│   │   └── utils/
-│   ├── features/
-│   │   ├── onboarding/
-│   │   ├── authentication/
-│   │   ├── dashboard/
-│   │   ├── cashier/
-│   │   ├── products/
-│   │   ├── inventory/
-│   │   ├── finance/
-│   │   ├── payments/
-│   │   ├── transactions/
-│   │   ├── reports/
-│   │   └── settings/
-│   └── shared/
-│       ├── providers/
-│       └── widgets/
-├── test/
-├── integration_test/
-│   └── app_e2e_test.dart
-└── pubspec.yaml
-```
-
----
 
 ## Panduan Developer (Menjalankan, Menguji & Build APK)
 
